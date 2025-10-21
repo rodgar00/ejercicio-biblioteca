@@ -29,4 +29,4 @@ class Book:
         return False
 
     def __str__(self):
-        return f"ISBN: {self.__isbn}, '{self.__title}' de {self.__author} -> ${self.__price:.2f}"
+        return f"ISBN: {self.__isbn}, '{self.__title}' de {self.__author} -> {self.__price:.2f}€"
