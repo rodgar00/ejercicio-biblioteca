@@ -1,4 +1,5 @@
 import random
+"""import secrets"""
 
 class Book:
     def __init__(self, title, author, price):
@@ -22,11 +23,17 @@ class Book:
 
         self.__isbn = random.randint(10**24, 10**25-1)
 
+    """ Esto (secrets) crea entre caracteres y números un código.
+    def crearISBN(self):
+        return secrets.token_hex(16)
+    """
+    @property
     def tieneDescuento(self):
         if self.__price > 25:
             self.__price -= 10
             return True
-        return False
+        else:
+            return False
 
     def __str__(self):
         return f"ISBN: {self.__isbn}, '{self.__title}' de {self.__author} -> {self.__price:.2f}€"
