@@ -8,7 +8,7 @@ class Book:
         if title.isnumeric():
             raise ValueError("El título no puede ser un número")
         if len(title) < 5:
-            raise ValueError("El título no puede tener más de 5 caracteres")
+            raise ValueError("El título no puede tener menos de 5 caracteres")
         self.__title = title
 
         if not author:
