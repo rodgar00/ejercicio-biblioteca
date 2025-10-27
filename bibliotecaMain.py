@@ -17,9 +17,13 @@ while not salir:
             print("Libro agregado correctamente.\n")
 
         elif opcion == "2":
-            print("\nLista de libros ingresados:")
-            for libro in libros:
-                print(libro)
+
+            if libros:
+                print("\nLista de libros ingresados:")
+                for libro in libros:
+                    print(libro)
+            else:
+                print("No hay libros ingresados\n")
 
         if opcion == "3":
             salir = False
